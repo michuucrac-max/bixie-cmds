@@ -517,18 +517,28 @@
       {
         "type": 1,
         "name": "setup",
-        "description": "Connect this channel to a Matador server.",
+        "description": "Connect selected Discord and Matator channels.",
         "options": [
+          {
+            "type": 7,
+            "name": "discord_channel",
+            "description": "Discord text channel connected to Matator.",
+            "required": true,
+            "channel_types": [
+              0,
+              5
+            ]
+          },
           {
             "type": 3,
             "name": "matator_invite",
-            "description": "Matador server invite link.",
+            "description": "Matator server invite link.",
             "required": true
           },
           {
             "type": 3,
             "name": "matator_server_id",
-            "description": "Matador server ID.",
+            "description": "Matator server ID.",
             "required": true
           }
         ]
@@ -545,4 +555,4 @@
       }
     ]
   }
-]\n
+]
