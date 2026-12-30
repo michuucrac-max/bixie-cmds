@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "server",
+  "title": "Servidor",
+  "description": "Identidad de Bixie por servidor, directorio de comunidades y panel público para crear salas de voz temporales.",
+  "controllers": [
+    "multiServerFeatures.js",
+    "communityFeatures.js",
+    "botProfileFeatures.js",
+    "temporaryVoiceFeatures.js",
+    "bixieServerSetup.js"
+  ],
+  "commands": {
+    "dashboardRoutes": [
+      "server"
+    ],
+    "standalone": [
+      "server",
+      "bump-reminder",
+      "botprofile",
+      "voice-rooms"
+    ],
+    "personalModules": []
+  }
+}

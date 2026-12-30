@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "tools",
+  "title": "Herramientas",
+  "description": "Creador de emojis por servidor, embeds, contadores, autorreacciones, prefijos y herramientas generales.",
+  "controllers": [
+    "serverToolsFeatures.js",
+    "logic.js",
+    "prefixConfig.js",
+    "embedStorage.js"
+  ],
+  "commands": {
+    "dashboardRoutes": [
+      "tools"
+    ],
+    "standalone": [
+      "dashboard",
+      "help",
+      "ping",
+      "invite",
+      "embed",
+      "voice",
+      "afk-embed",
+      "upload-file",
+      "placeholders",
+      "tools",
+      "channel-template",
+      "role-template",
+      "emoji",
+      "bridge"
+    ],
+    "personalModules": []
+  }
+}

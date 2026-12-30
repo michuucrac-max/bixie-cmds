@@ -1,0 +1,4 @@
+import test from "node:test";import assert from "node:assert/strict";import {loadCommandCatalog} from "../src/catalog.js";
+test("loads Bixie catalog",()=>{const c=loadCommandCatalog();assert.equal(c.version,"1.0.0");assert.equal(c.stats.sections,10);assert.equal(c.stats.baseCommands,30);assert.ok(c.standalone.includes("bridge"));assert.ok(c.dashboardRoutes.includes("community"));assert.ok(c.personalModules.includes("tts"));});
+test("base Slash names and descriptions are valid",()=>{const c=loadCommandCatalog(),names=c.baseCommands.map(x=>x.name);assert.equal(new Set(names).size,names.length);for(const x of c.baseCommands)assert.ok(x.description.length>0&&x.description.length<=100);});
+test("route and standalone names are unique",()=>{const c=loadCommandCatalog();assert.equal(new Set(c.dashboardRoutes).size,c.dashboardRoutes.length);assert.equal(new Set(c.standalone).size,c.standalone.length);});

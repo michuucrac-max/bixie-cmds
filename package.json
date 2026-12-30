@@ -1,0 +1,14 @@
+{
+  "name": "@bixie/commands",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Independent Discord command catalog runtime for Bixie",
+  "scripts": {
+    "start": "node src/worker.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

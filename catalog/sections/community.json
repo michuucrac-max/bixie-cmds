@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "community",
+  "title": "Comunidad",
+  "description": "Bienvenida, despedida, cumpleaños, confesiones, sugerencias, Torre de Babel global, boosts, automatizaciones, formularios, sorteos, alianzas e invitaciones.",
+  "controllers": [
+    "communityFeatures.js",
+    "communityAutomationFeatures.js",
+    "multiServerFeatures.js",
+    "engagementFeatures.js",
+    "birthdayFeatures.js",
+    "babelTowerFeatures.js"
+  ],
+  "commands": {
+    "dashboardRoutes": [
+      "community",
+      "giveaway",
+      "invites"
+    ],
+    "standalone": [
+      "bump",
+      "register",
+      "invites",
+      "anonymous",
+      "confess",
+      "suggestion",
+      "server-info",
+      "community",
+      "giveaway",
+      "automessage",
+      "birthday",
+      "babel"
+    ],
+    "personalModules": []
+  }
+}
