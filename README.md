@@ -37,3 +37,8 @@ Edita el JSON correspondiente, ejecuta `npm test`, publica el cambio en `main` y
 npm test
 npm start
 ```
+
+
+## Licence and repository scope
+
+This repository is **All Rights Reserved** unless a file contains a separate licence notice. See [LICENSE](LICENSE). Public visibility does not grant permission to reuse or redistribute the catalogue. The worker serves Bixie's Discord command definitions only; Matator commands and their registry remain separate.
