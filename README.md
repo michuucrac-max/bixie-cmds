@@ -12,6 +12,10 @@ Este proyecto no inicia una segunda sesión Gateway y no necesita el token de Di
 
 Los controladores señalados por las secciones se ejecutan desde el núcleo de Bixie mientras se migran a módulos desacoplados. Cambiar el catálogo no reinicia el bot, las conexiones de voz ni Matator.
 
+## Perfil de Bixie por servidor
+
+La sección `server` conserva `/botprofile` como comando independiente. Su controlador vive en el runtime Discord de Bixie y ofrece `/botprofile panel`, `/botprofile edit` (apodo, biografía, avatar y banner adjunto) y `/botprofile reset`. Los cambios se aplican al miembro actual de Bixie en el servidor seleccionado; no cambian el perfil global ni la configuración Matator. El dashboard web también incluye **Servidor → Perfil de Bixie**. Consulta la [guía de perfil por servidor](https://github.com/michuucrac-max/bixie-web/blob/main/docs/BOT_PROFILE.md).
+
 ## Controles de desarrollador
 
 - `b;ejecutar commands`: iniciar el proceso del catálogo.
